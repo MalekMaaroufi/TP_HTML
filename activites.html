@@ -6,14 +6,185 @@
     <title>Page d'activation</title>
     <meta name="description" content="Page d'activation du Club de Code.">
     <meta name="author" content="Malek Maaroufi" >
+    <style>table, th, td { border: 1px solid #555; border-collapse: collapse; padding: 4px 8px; }</style>
 </head>
 <body>
-    <h1>Nos activités</h1>
+    <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="activites.html">Activités</a></li>
+        <li><a href="inscription.html">Inscription</a></li>
+    </ul>
 
+    <hr> 
+    <h1>Nos activités</h1>
     <p>Cette page présentera prochainement les différentes activités du club.</p>
+    <h2>Sommaire</h2>
+    <ul>
+        <li><a href="#ateliers">Ateliers hebdomadaires</a></li>
+        <li><a href="#hackathon">Hackathon</a></li>
+        <li><a href="#lexique">Lexique</a></li>
+    </ul>
+
+    <h2 id="ateliers">Ateliers hebdomadaires</h2>
 
     <p>
-        &copy; 2026 &mdash; Club de Code&nbsp;TEK-UP. Tous droits réservés.
+        Le club organise chaque semaine des ateliers pratiques
+        pour aider les étudiants à développer leurs compétences.
     </p>
+
+    <h3>Thèmes du semestre</h3>
+
+    <ul>
+        <li>Développement Web
+            <ul>
+                <li>HTML et CSS</li>
+                <li>JavaScript</li>
+                <li>Frameworks Web</li>
+            </ul>
+        </li>
+
+        <li>Programmation
+            <ul>
+                <li>Langage C</li>
+                <li>Python</li>
+                <li>Java</li>
+            </ul>
+        </li>
+
+        <li>Intelligence Artificielle
+            <ul>
+                <li>Machine Learning</li>
+                <li>Deep Learning</li>
+            </ul>
+        </li>
+    </ul>
+
+    <hr>
+
+    <h2 id="hackathon">Hackathon</h2>
+
+    <p>
+        Le Hackathon est un événement durant lequel les membres
+        travaillent en équipe pour créer des solutions innovantes.
+    </p>
+
+    <h3>Déroulement du Hackathon</h3>
+
+    <ol>
+        <li>Inscription des participants.</li>
+        <li>Formation des équipes.</li>
+        <li>Présentation du sujet et des objectifs.</li>
+        <li>Développement des projets en équipe.</li>
+        <li>Présentation des solutions devant le jury.</li>
+        <li>Annonce des résultats et remise des prix.</li>
+    </ol>
+
+    <p>
+        Consultez le règlement du Hackathon :
+        <a href="docs/reglement.pdf" download>
+            Télécharger le règlement (PDF)
+        </a>
+    </p>
+
+    <hr>
+
+    <h2 id="lexique">Lexique</h2>
+
+    <p>Voici quelques termes informatiques utilisés dans nos ateliers :</p>
+
+    <dl>
+        <dt><strong>HTML</strong></dt>
+        <dd>
+            Langage de balisage utilisé pour structurer
+            le contenu des pages Web.
+        </dd>
+
+        <dt><strong>CSS</strong></dt>
+        <dd>
+            Langage utilisé pour définir la présentation
+            et le style des pages Web.
+        </dd>
+
+        <dt><strong>JavaScript</strong></dt>
+        <dd>
+            Langage de programmation permettant de rendre
+            les pages Web interactives.
+        </dd>
+    </dl>
+
+    <hr>
+
+    <h2>Documentation complémentaire</h2>
+
+    <p>
+        Pour approfondir vos connaissances en HTML,
+        consultez la documentation officielle de MDN :
+        <a href="https://developer.mozilla.org/fr/docs/Web/HTML"
+           target="_blank"
+           rel="noopener noreferrer">
+            Documentation HTML de MDN
+        </a>.
+    </p>
+
+    <hr>
+    <p>
+        <a href="#haut">Retour en haut ↑</a>
+    </p>
+    <hr>
+
+    <h2 id="planning">Planning de la semaine</h2>
+
+    <table>
+        <caption>Planning hebdomadaire du TEK-UP Code Club</caption>
+
+        <thead>
+            <tr>
+                <th scope="col">Créneau</th>
+                <th scope="col">Lundi</th>
+                <th scope="col">Mercredi</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <th scope="row">09h - 10h</th>
+                <td colspan="2">Atelier commun : Introduction au développement Web</td>
+            </tr>
+
+            <tr>
+                <th scope="row">10h - 11h</th>
+                <td>JavaScript</td>
+                <td rowspan="2">Projet Intelligence Artificielle</td>
+            </tr>
+
+            <tr>
+                <th scope="row">11h - 12h</th>
+                <td>Travail en équipe</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <th scope="row">Total</th>
+                <td>3 heures</td>
+                <td>3 heures</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <p>
+        Contact :
+        <a href="mailto:club@tek-up.tn?subject=Contact%20Club%20de%20Code">
+            Envoyer un email
+        </a>
+        <br>
+
+        Téléphone :
+        <a href="tel:+21670000000">+216 70 000 000</a>
+    </p>
+
+    <small>
+        &copy; 2026 &mdash; Club de Code TEK-UP. Tous droits réservés.
+    </small>
 </body>
 </html>
