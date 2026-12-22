@@ -1,0 +1,290 @@
+
+/*
+Héritage depuis body :
+Les propriétés héritées par li sont :
+- font-family
+- font-size
+- line-height
+- color
+
+Modèle de boîte :
+box-sizing: border-box permet d'inclure
+le padding et la bordure dans la largeur totale.
+*/
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+body {
+    margin: 0;
+}
+
+img,
+video {
+    max-width: 100%;
+    height: auto;
+}
+:root {
+    --primary-color: #1e293b;
+    --accent-color: #4f46e5;
+    --text-color: #334155;
+    --background-color: #f1f5f9;
+    --white-color: #ffffff;
+    --muted-color: #64748b;
+    --border-color: #cbd5e1;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+h1 {
+    font-size: 2.2rem;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+}
+
+h2 {
+    font-size: 1.7rem;
+    color: var(--accent-color);
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 0.5rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+h3 {
+    font-size: 1.3rem;
+    color: var(--primary-color);
+    margin-top: 1.5rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+blockquote {
+    background-color: var(--white-color);
+    border-left: 4px solid var(--accent-color);
+    padding: 1rem 1.5rem;
+    margin: 1.5rem 0;
+    font-style: italic;
+    border-radius: 0.5rem;
+}
+
+abbr[title] {
+    text-decoration: underline dotted;
+    cursor: help;
+}
+
+
+/* ==============================================
+   3. BOITES, COULEURS ET FONDS
+============================================== */
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+header,
+footer {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 1.5rem;
+}
+
+article,
+aside,
+fieldset {
+    background-color: var(--white-color);
+    border: 1px solid var(--border-color);
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 8px rgba(30, 41, 59, 0.10);
+    padding: 1.5rem;
+    margin: 1rem 0;
+}
+
+figcaption {
+    font-size: 0.875rem;
+    text-align: center;
+    color: var(--muted-color);
+    margin-top: 0.5rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    background-color: var(--white-color);
+}
+
+table,
+th,
+td {
+    border: 1px solid var(--border-color);
+}
+
+th,
+td {
+    padding: 0.75rem;
+    text-align: left;
+}
+
+th {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 0.75rem;
+    color: var(--primary-color);
+}
+
+a:link {
+    color: var(--accent-color);
+}
+
+a:visited {
+    color: var(--muted-color);
+}
+
+a:hover {
+    color: var(--primary-color);
+}
+
+a:active {
+    color: var(--accent-color);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 3px;
+}
+
+header nav ul,
+body > ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+header nav li,
+body > ul li {
+    display: inline-block;
+}
+
+header nav a,
+body > ul a {
+    display: block;
+    padding: 0.8rem 1.2rem;
+    text-decoration: none;
+    color: var(--white-color);
+    border-radius: 0.4rem;
+}
+
+header nav a:hover,
+header nav a:focus-visible,
+body > ul a:hover,
+body > ul a:focus-visible {
+    background-color: rgba(79, 70, 229, 0.25);
+    color: var(--white-color);
+}
+
+header nav a[aria-current="page"],
+body > ul a[aria-current="page"] {
+    background-color: var(--accent-color);
+    color: var(--white-color);
+}
+
+a[href$=".pdf"]::after {
+    content: " [PDF]";
+    font-size: 0.8rem;
+}
+
+a[href^="http"]::after {
+    content: " ↗";
+}
+
+footer a:link,
+footer a:visited {
+    color: var(--white-color);
+}
+
+footer a:hover,
+footer a:active {
+    color: var(--accent-color);
+}
+
+li::marker {
+    color: var(--accent-color);
+}
+
+dt {
+    font-weight: bold;
+    color: var(--accent-color);
+    margin-top: 1rem;
+}
+
+dd {
+    margin-left: 2rem;
+    margin-bottom: 0.75rem;
+}
+
+input:not([type="radio"]):not([type="checkbox"]),
+textarea,
+select {
+    font: inherit;
+    width: 100%;
+    padding: 0.7rem;
+    border: 1px solid var(--border-color);
+    border-radius: 0.4rem;
+    margin-bottom: 1rem;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+button[type="submit"] {
+    background-color: var(--accent-color);
+    color: var(--white-color);
+    border: 2px solid var(--accent-color);
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.4rem;
+    cursor: pointer;
+    font: inherit;
+}
+
+button[type="reset"] {
+    background-color: transparent;
+    color: var(--accent-color);
+    border: 2px solid var(--accent-color);
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.4rem;
+    cursor: pointer;
+    font: inherit;
+}
+
+button[type="submit"]:hover,
+button[type="reset"]:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
